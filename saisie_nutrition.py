@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ajoute des apports nutritionnels au Journal quotidien du classeur Excel voisin."""
+"""ajoute des apports nutritionnels au Journal quotidien du classeur excel voisin"""
 from datetime import date, datetime
 from pathlib import Path
 import shutil
@@ -10,9 +10,9 @@ except ImportError:
     print("Installe d'abord le module requis avec : python3 -m pip install openpyxl")
     raise SystemExit(1)
 
-FICHIER = Path(__file__).resolve().with_name("suivi_musculation_nutrition.xlsx")
-FEUILLE = "Journal quotidien"
-CHAMPS = {
+FICHIER= Path(__file__).resolve().with_name("suivi_musculation_nutrition.xlsx")
+FEUILLE= "Journal quotidien"
+CHAMPS ={
     "kcal": ("Calories (kcal)", "kcal"),
     "p": ("Protéines (g)", "g"),
     "g": ("Glucides (g)", "g"),
@@ -97,7 +97,6 @@ def main():
     shutil.copy2(FICHIER, backup)
     wb.save(FICHIER)
     print(f"enregistré, copie de sécurité : {backup.name}")
-
 
 if __name__ == "__main__":
     main()
