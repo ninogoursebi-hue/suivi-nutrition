@@ -1,9 +1,9 @@
 # suivi-nutrition
-Programme Python pour enregistrer mes apports nutritionnels dans un classeur Excel
+Programme python pour enregistrer mes apports nutritionnels dans un classeur excel
 
-Petit programme Python en ligne de commande pour enregistrer mes apports nutritionnels du jour (calories, protéines, glucides, lipides, eau, créatine) directement dans un classeur Excel, sans avoir à ouvrir le fichier.
+Petit programme python en ligne de commande pour enregistrer mes apports nutritionnels du jour (calories, protéines, glucides, lipides, eau, créatine) directement dans un classeur Excel, sans avoir à ouvrir le fichier.
 
-Projet personnel, réalisé pour remplacer la saisie manuelle dans mon tableau de suivi musculation et nutrition.
+Projet personnel, réalisé pour remplacer la saisie manuelle dans mon tableau de suivi musculation et nutrition
 
 ## Fonctionnalités
 
@@ -11,13 +11,13 @@ Projet personnel, réalisé pour remplacer la saisie manuelle dans mon tableau d
 - Choix de l'apport par son **code** (`kcal`, `p`, `g`, `lip`, `eau`, `c`) ou par son **numéro** dans le menu.
 - Recherche automatique de la **ligne du jour** dans le journal (plusieurs formats de date reconnus). Si la date du jour n'existe pas encore, une nouvelle ligne est créée.
 - **Vérification des saisies** : la quantité doit être un nombre positif, la virgule est acceptée (`0,5` ou `0.5`).
-- **Confirmation** avant toute écriture : la valeur actuelle, l'ajout et la nouvelle valeur sont affichés, puis le programme demande `o/n`.
+- **Confirmation** avant toute écriture : la valeur actuelle, l'ajout et la nouvelle valeur sont affichés, puis le programme demande `o/n`
 - **Copie de sécurité** automatique du classeur avant chaque enregistrement.
-- Messages d'erreur clairs si le classeur, la feuille ou les colonnes sont introuvables (aucune modification n'est alors effectuée).
+- Messages d'erreur clairs si le classeur, la feuille ou les colonnes sont introuvables (aucune modification n'est alors effectuée)
 
 ## Prérequis
 
-- Python 3
+- python 3
 - La bibliothèque [openpyxl](https://openpyxl.readthedocs.io/)
 
 ```bash
@@ -26,7 +26,7 @@ python3 -m pip install openpyxl
 
 ## Utilisation
 
-1. Place `saisie_nutrition.py` dans le **même dossier** que le classeur `suivi_musculation_nutrition.xlsx`.
+1. Place `saisie_nutrition.py` dans le **même dossier** que le classeur `suivi_musculation_nutrition.xlsx`
 2. Lance le programme :
 
 ```bash
@@ -71,7 +71,6 @@ Le classeur n'est pas fourni dans ce dépôt (il contient des données personnel
 Les noms, la feuille et les colonnes peuvent être modifiés en haut du fichier `saisie_nutrition.py` (variables `FICHIER`, `FEUILLE` et `CHAMPS`).
 
 ## Remarques
-
 - La copie de sécurité (`suivi_musculation_nutrition.backup.xlsx`) contient l'état du classeur **avant** la dernière modification et est écrasée à chaque enregistrement.
 - Ferme le classeur dans Excel avant d'utiliser le programme, sinon l'enregistrement peut échouer.
 
